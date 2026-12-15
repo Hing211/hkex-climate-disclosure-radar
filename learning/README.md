@@ -16,6 +16,7 @@
 | 文件 | 內容 |
 |---|---|
 | [學習路線](learning-plan.md) | 8 週計劃：中電案例 → ISSB → crosswalk → carbon accounting → sustainable finance |
+| [Scope 1／2／3 和 HKFRS S1／S2 概念](scope-hkfrs-s1-s2-explained.md) | 用中電例子解釋溫室氣體範圍和香港披露準則 |
 | [ISSB／HKFRS S2 學習模組](issb/README.md) | 4 週模組：分清 ISSB、IFRS S1／S2、HKFRS S1／S2 和 HKEX Part D |
 | [ISSB Week 1：中電 5 目標、3 風險、2 情景](issb/week1-clp.md) | 用中電 2025 報告做閱讀練習 |
 | [ISSB Week 2：12 行 crosswalk 填寫版](issb/week2-clp-crosswalk.md) | 中電 12 行對照、狀態、三強三弱和 Week 3 待查 |
