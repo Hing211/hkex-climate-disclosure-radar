@@ -1,5 +1,8 @@
 # ISSB 模組 Week 3：中電 2025 來源審核（年報、HKFRS S2 index、鑒證、數據冊）
 
+> **更新：** 2026-12-15 已透過 HKEXnews 取得中電 2025 年報（256 頁）；Net-Zero Transition pp. 33–38、五年 ESG 數據 p. 256。年報下載限制已解除；財務影響分析見 [memo](../finance/clp-2025-financial-impact-memo.md)。
+
+
 > 目的：查清中電 2025 的 ISSB／HKFRS S2 披露在哪裏，並找 3 個「可持續發展報告有講，但年報／其他文件更詳細」的例子。
 > 這不是合規意見；以下以官方頁面和報告連結為準。部分 PDF 直接下載被 CDN 阻擋，已標明。
 
