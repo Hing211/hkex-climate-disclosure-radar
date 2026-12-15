@@ -56,6 +56,7 @@
 - [香港 ESG 學習筆記](learning/README.md)
 - [ISSB／HKFRS S2 學習模組](learning/issb/README.md)
 - [ISSB Week 1：中電 5 目標、3 風險、2 情景](learning/issb/week1-clp.md)
+- [ISSB Week 2：12 行 crosswalk 填寫版](learning/issb/week2-clp-crosswalk.md)
 - [HKEX Part D ↔ HKFRS S2 crosswalk](learning/issb/hkex-hkfrs-s2-crosswalk.md)
 
 這些是**學習筆記**，不是正式評分或完整準則解讀；中電（0002）的 12 項仍在進行中，未加入官方 `data/scores.csv`。
