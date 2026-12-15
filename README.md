@@ -51,6 +51,17 @@
 
 ---
 
+## 學習筆記（ISSB／HKFRS S2）
+
+- [香港 ESG 學習筆記](learning/README.md)
+- [ISSB／HKFRS S2 學習模組](learning/issb/README.md)
+- [ISSB Week 1：中電 5 目標、3 風險、2 情景](learning/issb/week1-clp.md)
+- [HKEX Part D ↔ HKFRS S2 crosswalk](learning/issb/hkex-hkfrs-s2-crosswalk.md)
+
+這些是**學習筆記**，不是正式評分或完整準則解讀；中電（0002）的 12 項仍在進行中，未加入官方 `data/scores.csv`。
+
+---
+
 ## 方法
 
 - **樣本：** 兩個 HSCLI 成分股：華潤置地（1109）和港鐵公司（0066）。華潤置地為中資企業；港鐵為香港法定機構，作對比案例。
