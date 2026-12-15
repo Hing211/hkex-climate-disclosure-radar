@@ -59,6 +59,9 @@
 - [ISSB Week 2：12 行 crosswalk 填寫版](learning/issb/week2-clp-crosswalk.md)
 - [ISSB Week 3：來源審核](learning/issb/week3-clp-source-audit.md)
 - [ISSB Week 4：中電 HKFRS S2 準備度 memo](learning/issb/week4-clp-readiness-memo.md)
+- [Carbon Accounting Mini-Lab](learning/carbon-lab/README.md)（[Excel](learning/carbon-lab/carbon-accounting-mini-lab.xlsx)）
+- [中電 2025 年報財務影響 memo](learning/finance/clp-2025-financial-impact-memo.md)
+- [Sustainable Finance／ESG Investing 模組](learning/sustainable-finance/README.md)
 - [HKEX Part D ↔ HKFRS S2 crosswalk](learning/issb/hkex-hkfrs-s2-crosswalk.md)
 
 這些是**學習筆記**，不是正式評分或完整準則解讀；中電（0002）的 12 項仍在進行中，未加入官方 `data/scores.csv`。

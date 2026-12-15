@@ -21,6 +21,9 @@
 | [ISSB Week 2：12 行 crosswalk 填寫版](issb/week2-clp-crosswalk.md) | 中電 12 行對照、狀態、三強三弱和 Week 3 待查 |
 | [ISSB Week 3：來源審核](issb/week3-clp-source-audit.md) | 年報、HKFRS S2 index、鑒證、數據冊；三個「年報更詳細」例子 |
 | [ISSB Week 4：中電 HKFRS S2 準備度 memo](issb/week4-clp-readiness-memo.md) | 1 頁決策摘要：四支柱、三個投資者問題、強弱項和建議 |
+| [Carbon Accounting Mini-Lab](carbon-lab/README.md) | 中電、華潤置地、港鐵的 Scope 1/2、強度、基準年和目標進度；[Excel 工作簿](carbon-lab/carbon-accounting-mini-lab.xlsx) |
+| [中電 2025 年報財務影響 memo](finance/clp-2025-financial-impact-memo.md) | 用年報 pp.33–38、256 的減值、撥備、碳價、資本開支和物理風險 |
+| [Sustainable Finance／ESG Investing 模組](sustainable-finance/README.md) | 4 週模組；Week 1 綠色債券、SLL／SLB、ESG 評級 |
 | [HKEX Part D ↔ HKFRS S2 crosswalk](issb/hkex-hkfrs-s2-crosswalk.md) | 12 行對照、中電強項／缺口和待查問題 |
 
 ## 相關作品
