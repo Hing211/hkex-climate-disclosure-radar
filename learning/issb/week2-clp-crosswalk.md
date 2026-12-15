@@ -1,6 +1,6 @@
 # ISSB 模組 Week 2：中電 12 行 HKEX Part D ↔ HKFRS S2 對照（填寫版）
 
-> **Week 3 更新：** 中電 2025 年報是按 HKFRS S1／S2 編製的主報告；本文件 Week 2 的狀態主要基於可持續發展報告。STR-3、MET-3、MET-1／4 等要用年報、HKFRS S2 index、數據冊和鑒證報告更新。見 [Week 3 來源審核](issb-week3-clp-source-audit.md)。
+> **Week 3 更新：** 中電 2025 年報是按 HKFRS S1／S2 編製的主報告；本文件 Week 2 的狀態主要基於可持續發展報告。STR-3、MET-3、MET-1／4 等要用年報、HKFRS S2 index、數據冊和鑒證報告更新。見 [Week 3 來源審核](week3-clp-source-audit.md)。
 
 
 > 目的：把 Week 1 的 5 個目標、3 個風險、2 個情景／韌性重點，填入 12 行 crosswalk。
