@@ -38,6 +38,7 @@
 - 已完成：[ISSB Week 1 — 中電 5 目標、3 風險、2 情景／韌性](week1-clp.md)
 - 已完成：[ISSB Week 2 — 中電 12 行 crosswalk 填寫版](week2-clp-crosswalk.md)
 - 已完成：[ISSB Week 3 — 中電來源審核](week3-clp-source-audit.md)
+- 已完成：[ISSB Week 4 — 中電 HKFRS S2 準備度 memo](week4-clp-readiness-memo.md)
 
 - 讀 CLP 2025 報告的 **Net zero transition**、氣候風險、目標與績效；
 - 記下：目標、基準年、範圍、轉型計劃、情景、內部碳價／碳信用、保證。

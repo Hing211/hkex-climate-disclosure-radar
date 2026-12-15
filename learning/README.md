@@ -20,6 +20,7 @@
 | [ISSB Week 1：中電 5 目標、3 風險、2 情景](issb/week1-clp.md) | 用中電 2025 報告做閱讀練習 |
 | [ISSB Week 2：12 行 crosswalk 填寫版](issb/week2-clp-crosswalk.md) | 中電 12 行對照、狀態、三強三弱和 Week 3 待查 |
 | [ISSB Week 3：來源審核](issb/week3-clp-source-audit.md) | 年報、HKFRS S2 index、鑒證、數據冊；三個「年報更詳細」例子 |
+| [ISSB Week 4：中電 HKFRS S2 準備度 memo](issb/week4-clp-readiness-memo.md) | 1 頁決策摘要：四支柱、三個投資者問題、強弱項和建議 |
 | [HKEX Part D ↔ HKFRS S2 crosswalk](issb/hkex-hkfrs-s2-crosswalk.md) | 12 行對照、中電強項／缺口和待查問題 |
 
 ## 相關作品
