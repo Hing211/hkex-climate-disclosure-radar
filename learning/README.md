@@ -28,6 +28,7 @@
 | [Sustainable Finance Week 2：ESG 評級](sustainable-finance/week2-esg-ratings.md) | MSCI、Sustainalytics、恒生、CDP 等；中電例子 |
 | [Sustainalytics：Exposure vs Management](sustainable-finance/week2-sustainalytics-exposure.md) | 三層結構、未管理風險、為何高 Exposure 不一定高分 |
 | [中電、華潤置地、港鐵 ESG 評級比較](sustainable-finance/week2-rating-comparison.md) | 三間公司 MSCI／Sustainalytics 資料、差異、限制和投資者問題 |
+| [評級驅動因素拆解（中電例子）](sustainable-finance/week2-rating-drivers-exercise.md) | Management／Exposure 驅動因素、限制和練習答案 |
 | [HKEX Part D ↔ HKFRS S2 crosswalk](issb/hkex-hkfrs-s2-crosswalk.md) | 12 行對照、中電強項／缺口和待查問題 |
 
 ## 相關作品
