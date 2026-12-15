@@ -26,6 +26,7 @@
 | [Sustainable Finance／ESG Investing 模組](sustainable-finance/README.md) | 4 週模組；Week 1 綠色債券、SLL／SLB、ESG 評級 |
 | [Sustainable Finance Week 1：MTR 2025 綠色債券](sustainable-finance/week1-mtr-green-bond.md) | 5 個維度、避免排放、additionality、投資者問題 |
 | [Sustainable Finance Week 2：ESG 評級](sustainable-finance/week2-esg-ratings.md) | MSCI、Sustainalytics、恒生、CDP 等；中電例子 |
+| [Sustainalytics：Exposure vs Management](sustainable-finance/week2-sustainalytics-exposure.md) | 三層結構、未管理風險、為何高 Exposure 不一定高分 |
 | [HKEX Part D ↔ HKFRS S2 crosswalk](issb/hkex-hkfrs-s2-crosswalk.md) | 12 行對照、中電強項／缺口和待查問題 |
 
 ## 相關作品
