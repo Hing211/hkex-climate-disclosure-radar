@@ -52,7 +52,7 @@
 
 1. 用瀏覽器下載中電 2025 年報、HKFRS S2 content index、獨立鑒證報告和 ESG 數據冊；
 2. 補年報頁碼和情景／內部碳價／保證範圍；
-3. 更新 [Week 2 crosswalk](issb-week2-clp-crosswalk.md) 和 [Week 3 來源審核](issb-week3-clp-source-audit.md)；
+3. 更新 [Week 2 crosswalk](week2-clp-crosswalk.md) 和 [Week 3 來源審核](week3-clp-source-audit.md)；
 4. 把這份 memo 的「三個投資者問題」作為下一個 case 的分析模板。
 
 ---
