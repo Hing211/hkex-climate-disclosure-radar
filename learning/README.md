@@ -19,6 +19,7 @@
 | [Scope 1／2／3 和 HKFRS S1／S2 概念](scope-hkfrs-s1-s2-explained.md) | 用中電例子解釋溫室氣體範圍和香港披露準則 |
 | [Scope 3 的 15 個類別](scope3-15-categories.md) | 15 個類別中英對照、中電例子、常見陷阱和小測 |
 | [HKFRS S2 四大支柱詳解](hkfrs-s2-four-pillars-explained.md) | 管治、策略、風險管理、指標與目標；中電例子和缺口 |
+| [HKFRS S2 指標與目標細節](hkfrs-s2-metrics-targets-explained.md) | Scope 1/2/3、目標屬性、內部碳價、碳信用；中電例子和小測 |
 | [ISSB／HKFRS S2 學習模組](issb/README.md) | 4 週模組：分清 ISSB、IFRS S1／S2、HKFRS S1／S2 和 HKEX Part D |
 | [ISSB Week 1：中電 5 目標、3 風險、2 情景](issb/week1-clp.md) | 用中電 2025 報告做閱讀練習 |
 | [ISSB Week 2：12 行 crosswalk 填寫版](issb/week2-clp-crosswalk.md) | 中電 12 行對照、狀態、三強三弱和 Week 3 待查 |

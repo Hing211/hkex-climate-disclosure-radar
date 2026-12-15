@@ -57,6 +57,7 @@
 - [Scope 1／2／3 和 HKFRS S1／S2 概念](learning/scope-hkfrs-s1-s2-explained.md)
 - [Scope 3 的 15 個類別](learning/scope3-15-categories.md)
 - [HKFRS S2 四大支柱詳解](learning/hkfrs-s2-four-pillars-explained.md)
+- [HKFRS S2 指標與目標細節](learning/hkfrs-s2-metrics-targets-explained.md)
 - [ISSB／HKFRS S2 學習模組](learning/issb/README.md)
 - [ISSB Week 1：中電 5 目標、3 風險、2 情景](learning/issb/week1-clp.md)
 - [ISSB Week 2：12 行 crosswalk 填寫版](learning/issb/week2-clp-crosswalk.md)
