@@ -81,6 +81,21 @@
 - 比較中電、華潤置地、港鐵的評級差異；
 - 把 Week 2 的評級概念連到 Week 1 的綠色債券：同一間公司的「綠色融資」和「ESG 評級」是否一致？
 
+## 10. MSCI Key Issues（延伸）
+
+- MSCI 框架：**3 個支柱、10 個主題、35 個 Key Issues**；每個行業只選相關的 Key Issues，並用不同權重。
+- **公用事業（中電）** 的 Key Issues 包括：碳排放、水資源壓力、污染物排放與廢棄物、健康與安全、勞工管理、企業管治／商業道德等。
+- 每個 Key Issue 主要看 **Exposure（行業／公司暴露）** 和 **Management（管理能力：政策、目標、數據、行動、表現、驗證）**。
+- MSCI 評級是**相對同業**：公用事業 AA 不代表它比科技公司低碳；不能跨行業直接比較。
+- 中電 MSCI AA 的意思是：相對公用事業同業，中電管理重大 ESG 風險的能力較強；不代表它的絕對排放低。
+
+**小測答案：**
+1. 公用事業最可能的 MSCI Key Issue：A（碳排放）。
+2. MSCI 是否只看碳排放：B（不是，還有多個 Key Issues）。
+3. Key Issue 評分主要看：B（Exposure 和 Management）。
+4. 甚麼會令 Management 分數較高：B（清晰減碳目標、數據和行動）。
+5. 公用事業 AA 是否代表絕對碳排放低於科技公司：B（不是，只代表同業相對管理較好）。
+
 ## 來源
 
 - 中電 ESG 評級及獎項：<https://www.clpgroup.com/zh_hk/sustainability/report-esg-ratings/esg-ratings-awards.html>
