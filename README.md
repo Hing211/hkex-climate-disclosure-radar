@@ -63,6 +63,7 @@
 - [中電 2025 年報財務影響 memo](learning/finance/clp-2025-financial-impact-memo.md)
 - [Sustainable Finance／ESG Investing 模組](learning/sustainable-finance/README.md)
 - [Sustainable Finance Week 1：MTR 2025 綠色債券](learning/sustainable-finance/week1-mtr-green-bond.md)
+- [Sustainable Finance Week 2：ESG 評級](learning/sustainable-finance/week2-esg-ratings.md)
 - [HKEX Part D ↔ HKFRS S2 crosswalk](learning/issb/hkex-hkfrs-s2-crosswalk.md)
 
 這些是**學習筆記**，不是正式評分或完整準則解讀；中電（0002）的 12 項仍在進行中，未加入官方 `data/scores.csv`。

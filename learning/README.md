@@ -25,6 +25,7 @@
 | [中電 2025 年報財務影響 memo](finance/clp-2025-financial-impact-memo.md) | 用年報 pp.33–38、256 的減值、撥備、碳價、資本開支和物理風險 |
 | [Sustainable Finance／ESG Investing 模組](sustainable-finance/README.md) | 4 週模組；Week 1 綠色債券、SLL／SLB、ESG 評級 |
 | [Sustainable Finance Week 1：MTR 2025 綠色債券](sustainable-finance/week1-mtr-green-bond.md) | 5 個維度、避免排放、additionality、投資者問題 |
+| [Sustainable Finance Week 2：ESG 評級](sustainable-finance/week2-esg-ratings.md) | MSCI、Sustainalytics、恒生、CDP 等；中電例子 |
 | [HKEX Part D ↔ HKFRS S2 crosswalk](issb/hkex-hkfrs-s2-crosswalk.md) | 12 行對照、中電強項／缺口和待查問題 |
 
 ## 相關作品
